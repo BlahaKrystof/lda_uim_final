@@ -1,0 +1,7 @@
+# Verze musí odpovídat prostředí, ve kterém byl model natrénován (joblib/pickle).
+# Před odevzdáním ověřte přes `pip freeze` a případně upravte.
+numpy==2.4.0
+pandas==2.2.3
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
